@@ -76,8 +76,8 @@ const IPHONES = [
     storages:{ '64GB':'Rp 2.800.000','128GB':'Rp 3.100.000','256GB':'Rp 3.500.000' }
   },
   {
-    id:'iphone-12', name:'iPhone 12', tag:'5G Ready',
-    storages:{ '64GB':'Rp 3.200.000','128GB':'Rp 3.500.000','256GB':'Rp 3.900.000' }
+    id:'iphone-12', name:'iPhone 12', tag:'5G Ready,Promo 20%',
+    storages:{ '64GB':'Rp 2.500.000','128GB':'Rp 3.100.000','256GB':'Rp 3.500.000' }
   },
   {
     id:'iphone-12-pro', name:'iPhone 12 Pro', tag:'Pro',
@@ -92,8 +92,8 @@ const IPHONES = [
     storages:{ '128GB':'Rp 4.200.000','256GB':'Rp 4.700.000','512GB':'Rp 5.300.000' }
   },
   {
-    id:'iphone-13', name:'iPhone 13', tag:'Popular,Promo 30%',
-    storages:{ '128GB':'Rp 4.600.000','256GB':'Rp 5.000.000','512GB':'Rp 5.500.000' }
+    id:'iphone-13', name:'iPhone 13', tag:'Popular,Promo 40%',
+    storages:{ '128GB':'Rp 3,500.000','256GB':'Rp 4.000.000','512GB':'Rp 5.500.000' }
   },
   {
     id:'iphone-13-pro', name:'iPhone 13 Pro', tag:'Pro',
