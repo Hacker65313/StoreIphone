@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="iPhone Original Bergaransi - Toko iPhone terpercaya dengan pengiriman seluruh Indonesia.">
+  <title>iPhone Store Indonesia - iPhone Original Bergaransi</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📱</text></svg>">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+<script src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"></script>
+</head>
+<body>
+
+  <!-- LOADING -->
+  <div id="loading" class="loading-screen">
+    <div class="loading-logo"><i class="fab fa-apple"></i> iPhone Store</div>
+    <div class="loading-bar-wrap"><div class="loading-bar"></div></div>
+  </div>
+
+  <!-- TOAST -->
+  <div id="toast-box" class="toast-container"></div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="navbar-brand" onclick="navigate('home')"><i class="fab fa-apple"></i> iPhone Store</div>
+      <ul class="navbar-links">
+        <li><button class="nav-link active" data-page="home">Home</button></li>
+        <li><button class="nav-link" data-page="produk">Produk</button></li>
+        <li><button class="nav-link" data-page="testimoni">Testimoni</button></li>
+        <li><button class="nav-link" data-page="order">Order</button></li>
+        <li><button class="nav-link" data-page="faq">FAQ</button></li>
+      </ul>
+      <button id="nav-toggle" class="navbar-toggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MOBILE NAV -->
+  <div id="mobile-nav" class="mobile-nav">
+    <div class="mob-link active" data-page="home"><i class="fas fa-home"></i> Home</div>
+    <div class="mob-link" data-page="produk"><i class="fas fa-mobile-screen"></i> Produk</div>
+    <div class="mob-link" data-page="testimoni"><i class="fas fa-star"></i> Testimoni</div>
+    <div class="mob-link" data-page="order"><i class="fas fa-bag-shopping"></i> Order</div>
+    <div class="mob-link" data-page="faq"><i class="fas fa-circle-question"></i> FAQ</div>
+  </div>
+
+  <!-- ============================================
+       PAGE: HOME
+       ============================================ -->
+  <div id="page-home" class="page active">
+    <div class="hero-page">
+      <div class="hero-bg"><div id="particles" class="hero-particles"></div></div>
+      <div class="hero-content">
+        <div class="hero-badge hero-anim"><i class="fas fa-circle"></i> Trusted iPhone Store Indonesia</div>
+        <h1 class="hero-title hero-anim"><span class="highlight">iPhone Original</span><br>Bergaransi</h1>
+        <p class="hero-subtitle hero-anim">Dapatkan iPhone original Ibox second dengan harga terbaik. Garansi resmi dan pengiriman aman ke seluruh Indonesia.</p>
+        <div class="hero-features hero-anim">
+          <div class="hero-feature"><i class="fas fa-shield-halved"></i><span>Garansi Resmi</span></div>
+          <div class="hero-feature"><i class="fas fa-bolt"></i><span>Fast Response</span></div>
+          <div class="hero-feature"><i class="fas fa-truck-fast"></i><span>Pengiriman Seluruh Indonesia</span></div>
+        </div>
+        <div class="hero-buttons hero-anim">
+          <button class="btn btn-primary btn-lg" onclick="navigate('order')"><i class="fas fa-shopping-bag"></i> Pesan Sekarang</button>
+          <button class="btn btn-secondary btn-lg" onclick="navigate('produk')"><i class="fas fa-eye"></i> Lihat Produk</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================
+       PAGE: PRODUK
+       ============================================ -->
+  <div id="page-produk" class="page">
+    <div class="container">
+      <div class="page-header">
+        <div class="page-label">Koleksi Kami</div>
+        <h2 class="page-title">Pilih iPhone Impianmu</h2>
+        <p class="page-desc">Koleksi lengkap iPhone dari generasi terbaru hingga classic. Semua original dan bergaransi.</p>
+      </div>
+      <div id="products-grid" class="products-grid"></div>
+    </div>
+  </div>
+
+  <!-- ============================================
+       PAGE: TESTIMONI
+       ============================================ -->
+  <div id="page-testimoni" class="page">
+    <div class="container testi-page-inner">
+      <div class="page-header">
+        <div class="page-label">Testimoni</div>
+        <h2 class="page-title">Apa Kata Mereka?</h2>
+        <p class="page-desc">Ribuan pelanggan puas dengan layanan dan produk kami.</p>
+      </div>
+
+      <!-- Slider Testimoni Default -->
+      <div class="testi-slider-wrap">
+        <div id="testi-track" class="testi-track"></div>
+      </div>
+
+      <!-- Form Testimoni Customer -->
+      <div class="testi-form-section">
+        <div class="testi-form-title"><i class="fas fa-pen-to-square" style="color:var(--accent-blue)"></i> Bagikan Pengalamanmu</div>
+        <div style="max-width:500px">
+          <div class="form-group">
+            <label class="form-label">Rating</label>
+            <div id="star-rating" class="star-rating">
+              <i class="fas fa-star" data-rating="1"></i>
+              <i class="fas fa-star" data-rating="2"></i>
+              <i class="fas fa-star" data-rating="3"></i>
+              <i class="fas fa-star" data-rating="4"></i>
+              <i class="fas fa-star" data-rating="5"></i>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Nama</label>
+            <input type="text" id="t-nama" class="form-input" placeholder="Masukkan nama Anda">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Komentar</label>
+            <textarea id="t-komentar" class="form-input" rows="3" placeholder="Bagikan pengalaman Anda..." style="resize:vertical"></textarea>
+          </div>
+          <button class="btn btn-primary" onclick="submitTesti()" style="width:100%"><i class="fas fa-paper-plane"></i> Kirim Testimoni</button>
+        </div>
+      </div>
+
+      <!-- Customer Testimonials -->
+      <div id="cust-testi" class="customer-testimonials"></div>
+    </div>
+  </div>
+
+  <!-- ============================================
+       PAGE: ORDER
+       ============================================ -->
+  <div id="page-order" class="page">
+    <div class="container">
+      <div class="page-header">
+        <div class="page-label">Form Order</div>
+        <h2 class="page-title">Pesan Sekarang</h2>
+        <p class="page-desc">Isi formulir berikut untuk melakukan pemesanan iPhone.</p>
+      </div>
+
+      <div class="order-layout">
+        <!-- Form Column -->
+        <div>
+          <form id="order-form" onsubmit="event.preventDefault();submitOrder()">
+
+            <!-- Data Pribadi -->
+            <div class="sub-title"><i class="fas fa-user"></i> Data Pribadi</div>
+            <div class="form-group">
+              <label class="form-label">Nama Lengkap <span class="req">*</span></label>
+              <input type="text" id="o-nama" class="form-input" placeholder="Masukkan nama lengkap">
+            </div>
+            <div class="form-group">
+              <label class="form-label">Nomor WhatsApp <span class="req">*</span></label>
+              <input type="tel" id="o-wa" class="form-input" placeholder="Contoh: 081234567890">
+            </div>
+            <div class="form-group">
+              <label class="form-label">Alamat Lengkap <span class="req">*</span></label>
+              <textarea id="o-alamat" class="form-input" rows="3" placeholder="Masukkan alamat lengkap pengiriman" style="resize:vertical"></textarea>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">Provinsi <span class="req">*</span></label>
+                <input type="text" id="o-prov" class="form-input" placeholder="Contoh: Jawa Barat">
+              </div>
+              <div class="form-group">
+                <label class="form-label">Kota <span class="req">*</span></label>
+                <input type="text" id="o-kota" class="form-input" placeholder="Contoh: Bandung">
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Kode Pos <span class="req">*</span></label>
+              <input type="text" id="o-kode" class="form-input" placeholder="Contoh: 40123">
+            </div>
+
+            <div class="section-divider"></div>
+
+            <!-- Storage -->
+            <div class="sub-title"><i class="fas fa-hard-drive"></i> Pilihan Storage</div>
+            <div class="form-group">
+              <div class="sel-cards">
+                <div class="sel-card" data-s="32GB"  onclick="selStorage('32GB')">32GB</div>
+                <div class="sel-card" data-s="64GB"  onclick="selStorage('64GB')">64GB</div>
+                <div class="sel-card" data-s="128GB" onclick="selStorage('128GB')">128GB</div>
+                <div class="sel-card" data-s="256GB" onclick="selStorage('256GB')">256GB</div>
+                <div class="sel-card" data-s="512GB" onclick="selStorage('512GB')">512GB</div>
+                <div class="sel-card" data-s="1TB"   onclick="selStorage('1TB')">1TB</div>
+              </div>
+            </div>
+
+            <!-- Warna -->
+            <div class="sub-title"><i class="fas fa-palette"></i> Pilihan Warna</div>
+            <div class="form-group">
+              <div class="sel-cards">
+                <div class="sel-card" data-c="Black"   onclick="selColor('Black')"><span class="color-dot black"></span> Black</div>
+                <div class="sel-card" data-c="White"   onclick="selColor('White')"><span class="color-dot white"></span> White</div>
+                <div class="sel-card" data-c="Blue"    onclick="selColor('Blue')"><span class="color-dot blue"></span> Blue</div>
+                <div class="sel-card" data-c="Gold"    onclick="selColor('Gold')"><span class="color-dot gold"></span> Gold</div>
+                <div class="sel-card" data-c="Titanium" onclick="selColor('Titanium')"><span class="color-dot titanium"></span> Titanium</div>
+              </div>
+            </div>
+
+            <!-- Pengiriman -->
+            <div class="sub-title"><i class="fas fa-truck"></i> Pilihan Pengiriman</div>
+            <div class="form-group">
+              <div class="sel-cards">
+                <div class="sel-card" data-k="JNE"           onclick="selShip('JNE')"><i class="fas fa-box" style="font-size:0.75rem"></i> JNE</div>
+                <div class="sel-card" data-k="J&T"           onclick="selShip('J&T')"><i class="fas fa-box" style="font-size:0.75rem"></i> J&T</div>
+                <div class="sel-card" data-k="SiCepat"       onclick="selShip('SiCepat')"><i class="fas fa-box" style="font-size:0.75rem"></i> SiCepat</div>
+                <div class="sel-card" data-k="AnterAja"      onclick="selShip('AnterAja')"><i class="fas fa-box" style="font-size:0.75rem"></i> AnterAja</div>
+                <div class="sel-card" data-k="Ninja Express" onclick="selShip('Ninja Express')"><i class="fas fa-box" style="font-size:0.75rem"></i> Ninja Express</div>
+              </div>
+            </div>
+
+            <div class="section-divider"></div>
+
+            <!-- Pembayaran -->
+            <div class="sub-title"><i class="fas fa-credit-card"></i> Metode Pembayaran</div>
+            <div id="pay-grid" class="pay-grid"></div>
+            <div id="pay-detail" class="pay-detail"></div>
+
+            <div class="section-divider"></div>
+
+            <!-- Upload -->
+<div class="sub-title">
+  <i class="fas fa-receipt"></i>
+  Upload Bukti Transfer
+</div>
+
+<div class="form-group">
+
+  <label for="upload-input" id="upload-area" class="upload-area">
+
+    <div class="upload-icon">
+      <i class="fas fa-cloud-arrow-up"></i>
+    </div>
+
+    <div id="upload-text" class="upload-text">
+      Klik untuk upload bukti transfer
+    </div>
+
+    <div class="upload-hint">
+      Format: JPG, PNG, JPEG
+    </div>
+
+    <img
+      id="upload-preview"
+      class="upload-preview"
+      alt="Preview"
+    >
+
+  </label>
+
+  <input
+    type="file"
+    id="upload-input"
+    accept="image/*"
+  >
+
+</div>
+            <!-- Submit -->
+            <button type="submit" id="submit-btn" class="btn btn-primary btn-lg" style="width:100%;margin-top:8px"><i class="fas fa-paper-plane"></i> Kirim Order</button>
+
+          </form>
+        </div>
+
+        <!-- Summary Sidebar -->
+        <div>
+          <div class="order-summary">
+            <div class="order-sum-title"><i class="fas fa-clipboard-list" style="color:var(--accent-blue)"></i> Ringkasan Order</div>
+            <div id="sum-content">
+              <div class="no-product-msg"><i class="fas fa-hand-pointer"></i>Pilih produk iPhone terlebih dahulu</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================
+       PAGE: FAQ
+       ============================================ -->
+  <div id="page-faq" class="page">
+    <div class="container">
+      <div class="page-header">
+        <div class="page-label">FAQ</div>
+        <h2 class="page-title">Pertanyaan Umum</h2>
+        <p class="page-desc">Temukan jawaban untuk pertanyaan yang sering ditanyakan.</p>
+      </div>
+      <div id="faq-list" class="faq-page-inner"></div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand"><i class="fab fa-apple"></i> iPhone Store</div>
+        <div class="footer-copy">&copy; 2025 iPhone Store Indonesia. All rights reserved.</div>
+        <div class="footer-socials">
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WA FLOAT -->
+  <a href="https://wa.me/62895429586904" target="_blank" class="wa-float" aria-label="Chat WhatsApp"><i class="fab fa-whatsapp"></i></a>
+
+  <script src="script.js"></script>
+</body>
+</html>
